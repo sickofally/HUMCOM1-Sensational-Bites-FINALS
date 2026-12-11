@@ -1,7 +1,7 @@
 # DESIGN NOTES — Sensational Bites
 
-**Name:** Allyson Roque (confirm exact name format)  
-**Section:** [Enter your section]  
+**Name:** Allyson Roque
+**Section:** IDA4
 **Theme:** Bakery / baked goods
 
 ## 1. Target audience
