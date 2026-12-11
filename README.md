@@ -1,7 +1,7 @@
 # Sensational Bites
 
-- **Name:** Allyson Roque (please confirm the exact name format required by your instructor)
-- **Section:** [Enter your section]
+- **Name:** Allyson Roque
+- **Section:** IDA4
 - **Theme:** Bakery / baked goods
 
 ## Pages
