@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sensational Bites bakery concept: browse sample baked goods, a gallery, ordering tips, and contact information.">
+  <title>Contact & Inquiry | Sensational Bites</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../index.html">Sensational <span>Bites</span></a>
+  <nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="guide.html">Guide</a><a href="reviews.html">Reviews</a><a href="contact.html" aria-current="page" class="active">Contact</a><a href="faq.html">FAQ</a></nav>
+</header>
+<main>
+
+<section class="page-intro"><p class="eyebrow">We would like to hear from you</p><h1>Contact & Inquiry</h1><p>Use this sample form to practice writing a clear bakery inquiry. This static class project does not transmit or store submissions.</p></section>
+<section class="section two-column align-start"><div class="form-panel"><h2>Send an inquiry</h2><p>Fields marked with an asterisk are required. Please use sample details only.</p><form id="inquiry-form" action="#form-message" method="get">
+<div class="form-field"><label for="full-name">Full name *</label><input id="full-name" name="name" type="text" required minlength="2" autocomplete="name" placeholder="e.g. Alex Santos"><small>Enter at least 2 characters.</small></div>
+<div class="form-field"><label for="email">Email address *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com"><small>Use a valid email format.</small></div>
+<div class="form-field"><label for="phone">Contact number</label><input id="phone" name="phone" type="tel" pattern="[0-9+() -]{7,20}" minlength="7" placeholder="e.g. 0917 123 4567"><small>Use 7 to 20 digits or common phone symbols.</small></div>
+<div class="form-field"><label for="needed-date">Preferred date *</label><input id="needed-date" name="date" type="date" required><small>Select your preferred date.</small></div>
+<div class="form-field"><label for="request-type">Type of inquiry *</label><select id="request-type" name="request" required><option value="">Choose one</option><option>Menu item</option><option>Custom cake</option><option>Bulk order</option><option>Other question</option></select></div>
+<div class="form-field"><label for="message">Order details *</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Tell us the item, quantity, and any details."></textarea><small>Write at least 10 characters. Do not enter private or sensitive information.</small></div>
+<button class="button" type="submit">Check my inquiry</button><p id="form-message" class="form-feedback" aria-live="polite">Your entries will be checked in this browser only. Nothing will be sent.</p>
+</form></div><aside class="contact-details"><h2>Before you submit</h2><p>Double-check the item, quantity, preferred date, and any custom details. The menu prices are examples only, so ask for confirmation before making plans.</p><h3>Contact method</h3><p>Email: <a href="mailto:hello@sensationalbites.example">hello@sensationalbites.example</a></p><p class="small-note">This is a fictional contact address for the class project, not a monitored inbox.</p><h3>Useful pages</h3><ul><li><a href="menu.html">Menu and sample prices</a></li><li><a href="guide.html">Ordering checklist</a></li><li><a href="faq.html">Frequently asked questions</a></li></ul></aside></section>
+
+</main>
+<footer class="site-footer"><div><a class="brand footer-brand" href="../index.html">Sensational <span>Bites</span></a><p>A student-created bakery website concept for HUMCOM.</p></div><div class="footer-links"><a href="faq.html">Help & FAQ</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a href="about.html">About</a></div><p class="copyright">© 2026 Sensational Bites · Sample project content</p></footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>
